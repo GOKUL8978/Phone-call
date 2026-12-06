@@ -1,0 +1,8 @@
+{
+  "name": "phone-call-tracker",
+  "version": "1.0.0",
+  "description": "Live dashboard of incoming phone calls, fed by an Android phone",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=18" }
+}
